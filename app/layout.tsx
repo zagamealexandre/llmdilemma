@@ -3,7 +3,7 @@ import "./styles/arcade.css";
 import type { ReactNode } from "react";
 
 export const metadata = {
-  title: "PD Arena",
+  title: "LLM Dilemma",
   description: "Multi-provider Prisoner's Dilemma arena"
 };
 
