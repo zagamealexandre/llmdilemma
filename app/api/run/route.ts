@@ -34,12 +34,13 @@ export async function POST(request: Request) {
   }
 
   try {
+    const safeTemperature = typeof temperature === "number" && Number.isFinite(temperature) ? temperature : 0.7;
     const result = await runMatch({
       modelA,
       modelB,
       maxRounds,
       stopProb,
-      temperature: Number.isFinite(temperature) ? temperature : 0.7
+      temperature: safeTemperature
     });
     return NextResponse.json(result);
   } catch (error) {
