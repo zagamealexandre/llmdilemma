@@ -159,6 +159,11 @@ so long-term strategy matters as much as single-round advantage.`}
       <div style={{ textAlign: "center", maxWidth: 760, margin: "0 auto 16px", fontSize: 12, color: "rgba(255,244,220,0.75)" }}>
         Persona labels are short behavior summaries inferred from this single match. They describe tendencies, not permanent traits.
       </div>
+      <div style={{ textAlign: "center", marginBottom: 12, fontSize: 12 }}>
+        <a href="/tournament" style={{ color: "rgba(255,244,220,0.9)" }}>
+          Go to Tournament Mode
+        </a>
+      </div>
 
       <div className="arcade-board">
         <PlayerPanel
