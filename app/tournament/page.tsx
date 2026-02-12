@@ -178,11 +178,27 @@ export default function TournamentPage() {
             <input className="arcade-input" type="number" min={1} max={500} value={maxRounds} onChange={(event) => setMaxRounds(Number(event.target.value))} disabled={loading} />
           </div>
           <div>
-            <div className="arcade-label">Stop probability</div>
+            <div className="arcade-label info-wrap">
+              Stop probability
+              <span className="info-icon">
+                ?
+                <span className="tooltip">
+                  Chance the match ends after each round. Lower values make longer games.
+                </span>
+              </span>
+            </div>
             <input className="arcade-input" type="number" min={0} max={1} step={0.01} value={stopProb} onChange={(event) => setStopProb(Number(event.target.value))} disabled={loading} />
           </div>
           <div>
-            <div className="arcade-label">Temperature</div>
+            <div className="arcade-label info-wrap">
+              Temperature
+              <span className="info-icon">
+                ?
+                <span className="tooltip">
+                  Controls randomness. Lower = more consistent strategy, higher = more unpredictable behavior.
+                </span>
+              </span>
+            </div>
             <input className="arcade-input" type="number" min={0} max={2} step={0.1} value={temperature} onChange={(event) => setTemperature(Number(event.target.value))} disabled={loading} />
           </div>
         </div>

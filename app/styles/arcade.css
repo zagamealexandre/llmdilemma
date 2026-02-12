@@ -249,6 +249,7 @@
   display: grid;
   gap: 12px;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  align-items: end;
 }
 
 .arcade-button {
@@ -311,6 +312,52 @@
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: rgba(255, 244, 220, 0.7);
+}
+
+.info-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.info-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 244, 220, 0.5);
+  color: rgba(255, 244, 220, 0.9);
+  background: rgba(0, 0, 0, 0.35);
+  font-size: 11px;
+  line-height: 16px;
+  text-align: center;
+  cursor: default;
+  position: relative;
+}
+
+.info-icon:hover .tooltip {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translate(-50%, 6px);
+  background: rgba(8, 11, 19, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 244, 220, 0.9);
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  width: 220px;
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+  z-index: 5;
 }
 
 .log-panel {
